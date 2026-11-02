@@ -1,56 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "26-10-2026",
+      "date": "02-11-2026",
       "weekday": "Mandag",
-      "dish": "Chili con carne med creme fraiche, chips og ris"
+      "dish": "Butterchicken med urtecreme, ris og fladbrød"
     },
     {
-      "date": "27-10-2026",
+      "date": "03-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Kyllingelår i paprikaflødesauce med perlebyg"
+      "dish": "Stegt nakkefilet med æblekompot og urtebyg"
     },
     {
-      "date": "28-10-2026",
+      "date": "04-11-2026",
       "weekday": "Onsdag",
-      "dish": "Lasagne med linser og oksekød"
+      "dish": "Oksegryde med svampe, løg og rodfrugter"
     },
     {
-      "date": "29-10-2026",
+      "date": "05-11-2026",
       "weekday": "Torsdag",
-      "dish": "Kyllingefrikassé med ris"
+      "dish": "Kyllingelår i tomat og timian med bagte grøntsager"
     },
     {
-      "date": "30-10-2026",
+      "date": "06-11-2026",
       "weekday": "Fredag",
-      "dish": "Pulled pork burger med BBQ og grove fritter"
+      "dish": "Flæskestegs sandwich"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "26-10-2026",
+      "date": "02-11-2026",
       "weekday": "Mandag",
-      "dish": "Chili con carne med creme fraiche, chips og ris"
+      "dish": "Butterchicken med urtecreme, ris og fladbrød"
     },
     {
-      "date": "27-10-2026",
+      "date": "03-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Kyllingelår i paprikaflødesauce med perlebyg"
+      "dish": "Stegt nakkefilet med æblekompot og urtebyg"
     },
     {
-      "date": "28-10-2026",
+      "date": "04-11-2026",
       "weekday": "Onsdag",
-      "dish": "Lasagne med linser og oksekød"
+      "dish": "Oksegryde med svampe, løg og rodfrugter"
     },
     {
-      "date": "29-10-2026",
+      "date": "05-11-2026",
       "weekday": "Torsdag",
-      "dish": "Kyllingefrikassé med ris"
+      "dish": "Kyllingelår i tomat og timian med bagte grøntsager"
     },
     {
-      "date": "30-10-2026",
+      "date": "06-11-2026",
       "weekday": "Fredag",
-      "dish": "Pulled pork burger med BBQ og grove fritter"
+      "dish": "Flæskestegs sandwich"
     }
   ]
 }
