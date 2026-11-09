@@ -1,56 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "02-11-2026",
+      "date": "09-11-2026",
       "weekday": "Mandag",
-      "dish": "Butterchicken med urtecreme, ris og fladbrød"
+      "dish": "Kylling i karry med ris"
     },
     {
-      "date": "03-11-2026",
+      "date": "10-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Stegt nakkefilet med æblekompot og urtebyg"
+      "dish": "Grøntsagslasagne med linser, spinat og tomat."
     },
     {
-      "date": "04-11-2026",
+      "date": "11-11-2026",
       "weekday": "Onsdag",
-      "dish": "Oksegryde med svampe, løg og rodfrugter"
+      "dish": "Kyllingelår med citron og timian. Hertil bulgur med kikærter"
     },
     {
-      "date": "05-11-2026",
+      "date": "12-11-2026",
       "weekday": "Torsdag",
-      "dish": "Kyllingelår i tomat og timian med bagte grøntsager"
+      "dish": "Indisk inspireret dahl med røde linser, ristede blomkål, spinat og naanbrød. Vegetarisk hovedret."
     },
     {
-      "date": "06-11-2026",
+      "date": "13-11-2026",
       "weekday": "Fredag",
-      "dish": "Flæskestegs sandwich"
+      "dish": "Ovnstegt kalkunbryst med timian og citron Stegte kartofler med persille Cremet svampesauce"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "02-11-2026",
+      "date": "09-11-2026",
       "weekday": "Mandag",
-      "dish": "Butterchicken med urtecreme, ris og fladbrød"
+      "dish": "Kylling i karry med ris"
     },
     {
-      "date": "03-11-2026",
+      "date": "10-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Stegt nakkefilet med æblekompot og urtebyg"
+      "dish": "Grøntsagslasagne med linser, spinat og tomat."
     },
     {
-      "date": "04-11-2026",
+      "date": "11-11-2026",
       "weekday": "Onsdag",
-      "dish": "Oksegryde med svampe, løg og rodfrugter"
+      "dish": "Kyllingelår med citron og timian. Hertil bulgur med kikærter"
     },
     {
-      "date": "05-11-2026",
+      "date": "12-11-2026",
       "weekday": "Torsdag",
-      "dish": "Kyllingelår i tomat og timian med bagte grøntsager"
+      "dish": "Indisk inspireret dahl med røde linser, ristede blomkål, spinat og naanbrød. Vegetarisk hovedret."
     },
     {
-      "date": "06-11-2026",
+      "date": "13-11-2026",
       "weekday": "Fredag",
-      "dish": "Flæskestegs sandwich"
+      "dish": "Ovnstegt kalkunbryst med timian og citron Stegte kartofler med persille Cremet svampesauce"
     }
   ]
 }
