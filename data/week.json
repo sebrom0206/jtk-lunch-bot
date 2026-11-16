@@ -1,56 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "09-11-2026",
+      "date": "16-11-2026",
       "weekday": "Mandag",
-      "dish": "Kylling i karry med ris"
+      "dish": "Spaghetti Bolognese"
     },
     {
-      "date": "10-11-2026",
+      "date": "17-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Grøntsagslasagne med linser, spinat og tomat."
+      "dish": "Marry me chicken med pasta"
     },
     {
-      "date": "11-11-2026",
+      "date": "18-11-2026",
       "weekday": "Onsdag",
-      "dish": "Kyllingelår med citron og timian. Hertil bulgur med kikærter"
+      "dish": "Boller i karry med ris"
     },
     {
-      "date": "12-11-2026",
+      "date": "19-11-2026",
       "weekday": "Torsdag",
-      "dish": "Indisk inspireret dahl med røde linser, ristede blomkål, spinat og naanbrød. Vegetarisk hovedret."
+      "dish": "Mexigryde med svinekød og bønner"
     },
     {
-      "date": "13-11-2026",
+      "date": "20-11-2026",
       "weekday": "Fredag",
-      "dish": "Ovnstegt kalkunbryst med timian og citron Stegte kartofler med persille Cremet svampesauce"
+      "dish": "Stegte nudler med æg, soja og kylling"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "09-11-2026",
+      "date": "16-11-2026",
       "weekday": "Mandag",
-      "dish": "Kylling i karry med ris"
+      "dish": "Spaghetti Bolognese"
     },
     {
-      "date": "10-11-2026",
+      "date": "17-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Grøntsagslasagne med linser, spinat og tomat."
+      "dish": "Marry me chicken med pasta"
     },
     {
-      "date": "11-11-2026",
+      "date": "18-11-2026",
       "weekday": "Onsdag",
-      "dish": "Kyllingelår med citron og timian. Hertil bulgur med kikærter"
+      "dish": "Boller i karry med ris"
     },
     {
-      "date": "12-11-2026",
+      "date": "19-11-2026",
       "weekday": "Torsdag",
-      "dish": "Indisk inspireret dahl med røde linser, ristede blomkål, spinat og naanbrød. Vegetarisk hovedret."
+      "dish": "Mexigryde med svinekød og bønner"
     },
     {
-      "date": "13-11-2026",
+      "date": "20-11-2026",
       "weekday": "Fredag",
-      "dish": "Ovnstegt kalkunbryst med timian og citron Stegte kartofler med persille Cremet svampesauce"
+      "dish": "Stegte nudler med æg, soja og kylling"
     }
   ]
 }
