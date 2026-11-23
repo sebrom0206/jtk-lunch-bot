@@ -1,56 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "16-11-2026",
+      "date": "23-11-2026",
       "weekday": "Mandag",
-      "dish": "Spaghetti Bolognese"
+      "dish": "Kylling Tikka Masala med fladbrød, ris, yoghurt og koriander"
     },
     {
-      "date": "17-11-2026",
+      "date": "24-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Marry me chicken med pasta"
+      "dish": "Nakkefilet med grønt, sennepssauce og kartofler"
     },
     {
-      "date": "18-11-2026",
+      "date": "25-11-2026",
       "weekday": "Onsdag",
-      "dish": "Boller i karry med ris"
+      "dish": "Moussaka med oksekød og linser"
     },
     {
-      "date": "19-11-2026",
+      "date": "26-11-2026",
       "weekday": "Torsdag",
-      "dish": "Mexigryde med svinekød og bønner"
+      "dish": "Mørbradgryde med champignon, løg og fløde"
     },
     {
-      "date": "20-11-2026",
+      "date": "27-11-2026",
       "weekday": "Fredag",
-      "dish": "Stegte nudler med æg, soja og kylling"
+      "dish": "Pasta carbonara med bacon og svampe"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "16-11-2026",
+      "date": "23-11-2026",
       "weekday": "Mandag",
-      "dish": "Spaghetti Bolognese"
+      "dish": "Kylling Tikka Masala med fladbrød, ris, yoghurt og koriander"
     },
     {
-      "date": "17-11-2026",
+      "date": "24-11-2026",
       "weekday": "Tirsdag",
-      "dish": "Marry me chicken med pasta"
+      "dish": "Nakkefilet med grønt, sennepssauce og kartofler"
     },
     {
-      "date": "18-11-2026",
+      "date": "25-11-2026",
       "weekday": "Onsdag",
-      "dish": "Boller i karry med ris"
+      "dish": "Moussaka med oksekød og linser"
     },
     {
-      "date": "19-11-2026",
+      "date": "26-11-2026",
       "weekday": "Torsdag",
-      "dish": "Mexigryde med svinekød og bønner"
+      "dish": "Mørbradgryde med champignon, løg og fløde"
     },
     {
-      "date": "20-11-2026",
+      "date": "27-11-2026",
       "weekday": "Fredag",
-      "dish": "Stegte nudler med æg, soja og kylling"
+      "dish": "Pasta carbonara med bacon og svampe"
     }
   ]
 }
