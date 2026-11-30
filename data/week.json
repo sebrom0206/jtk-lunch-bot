@@ -1,56 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "23-11-2026",
+      "date": "30-11-2026",
       "weekday": "Mandag",
-      "dish": "Kylling Tikka Masala med fladbrød, ris, yoghurt og koriander"
+      "dish": "Panang karry med kylling, grøntsager og jasminris"
     },
     {
-      "date": "24-11-2026",
+      "date": "01-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Nakkefilet med grønt, sennepssauce og kartofler"
+      "dish": "Stegte nudler med kylling og grønt"
     },
     {
-      "date": "25-11-2026",
+      "date": "02-12-2026",
       "weekday": "Onsdag",
-      "dish": "Moussaka med oksekød og linser"
+      "dish": "Cremet pasta med chorizo, porrer og spinat"
     },
     {
-      "date": "26-11-2026",
+      "date": "03-12-2026",
       "weekday": "Torsdag",
-      "dish": "Mørbradgryde med champignon, løg og fløde"
+      "dish": "Chili con carne med creme fraiche og ris"
     },
     {
-      "date": "27-11-2026",
+      "date": "04-12-2026",
       "weekday": "Fredag",
-      "dish": "Pasta carbonara med bacon og svampe"
+      "dish": "Flæskesteg med rødkål, sauce og kartofler"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "23-11-2026",
+      "date": "30-11-2026",
       "weekday": "Mandag",
-      "dish": "Kylling Tikka Masala med fladbrød, ris, yoghurt og koriander"
+      "dish": "Panang karry med kylling, grøntsager og jasminris"
     },
     {
-      "date": "24-11-2026",
+      "date": "01-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Nakkefilet med grønt, sennepssauce og kartofler"
+      "dish": "Stegte nudler med kylling og grønt"
     },
     {
-      "date": "25-11-2026",
+      "date": "02-12-2026",
       "weekday": "Onsdag",
-      "dish": "Moussaka med oksekød og linser"
+      "dish": "Cremet pasta med chorizo, porrer og spinat"
     },
     {
-      "date": "26-11-2026",
+      "date": "03-12-2026",
       "weekday": "Torsdag",
-      "dish": "Mørbradgryde med champignon, løg og fløde"
+      "dish": "Chili con carne med creme fraiche og ris"
     },
     {
-      "date": "27-11-2026",
+      "date": "04-12-2026",
       "weekday": "Fredag",
-      "dish": "Pasta carbonara med bacon og svampe"
+      "dish": "Flæskesteg med rødkål, sauce og kartofler"
     }
   ]
 }
