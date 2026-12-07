@@ -1,56 +1,46 @@
 {
   "Kilen": [
     {
-      "date": "30-11-2026",
+      "date": "07-12-2026",
       "weekday": "Mandag",
-      "dish": "Panang karry med kylling, grøntsager og jasminris"
+      "dish": "Butterchicken med urte yoghurt, fladbrød & jasmin ris"
     },
     {
-      "date": "01-12-2026",
+      "date": "08-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Stegte nudler med kylling og grønt"
+      "dish": "Skinkeculotte med bagte rødløg, kartofler & estragon sauce"
     },
     {
-      "date": "02-12-2026",
+      "date": "09-12-2026",
       "weekday": "Onsdag",
-      "dish": "Cremet pasta med chorizo, porrer og spinat"
+      "dish": "Chop suey med kylling og grøntsager serveret med nudler"
     },
     {
-      "date": "03-12-2026",
+      "date": "10-12-2026",
       "weekday": "Torsdag",
-      "dish": "Chili con carne med creme fraiche og ris"
-    },
-    {
-      "date": "04-12-2026",
-      "weekday": "Fredag",
-      "dish": "Flæskesteg med rødkål, sauce og kartofler"
+      "dish": "Græsk farsbrød med feta serveret med kartofler & sauce (svinekød)"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "30-11-2026",
+      "date": "07-12-2026",
       "weekday": "Mandag",
-      "dish": "Panang karry med kylling, grøntsager og jasminris"
+      "dish": "Butterchicken med urte yoghurt, fladbrød & jasmin ris"
     },
     {
-      "date": "01-12-2026",
+      "date": "08-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Stegte nudler med kylling og grønt"
+      "dish": "Skinkeculotte med bagte rødløg, kartofler & estragon sauce"
     },
     {
-      "date": "02-12-2026",
+      "date": "09-12-2026",
       "weekday": "Onsdag",
-      "dish": "Cremet pasta med chorizo, porrer og spinat"
+      "dish": "Chop suey med kylling og grøntsager serveret med nudler"
     },
     {
-      "date": "03-12-2026",
+      "date": "10-12-2026",
       "weekday": "Torsdag",
-      "dish": "Chili con carne med creme fraiche og ris"
-    },
-    {
-      "date": "04-12-2026",
-      "weekday": "Fredag",
-      "dish": "Flæskesteg med rødkål, sauce og kartofler"
+      "dish": "Græsk farsbrød med feta serveret med kartofler & sauce (svinekød)"
     }
   ]
 }
