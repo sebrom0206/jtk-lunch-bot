@@ -1,46 +1,56 @@
 {
   "Kilen": [
     {
-      "date": "07-12-2026",
+      "date": "14-12-2026",
       "weekday": "Mandag",
-      "dish": "Butterchicken med urte yoghurt, fladbrød & jasmin ris"
+      "dish": "Spaghetti Bolognese"
     },
     {
-      "date": "08-12-2026",
+      "date": "15-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Skinkeculotte med bagte rødløg, kartofler & estragon sauce"
+      "dish": "Marry me chicken med pasta"
     },
     {
-      "date": "09-12-2026",
+      "date": "16-12-2026",
       "weekday": "Onsdag",
-      "dish": "Chop suey med kylling og grøntsager serveret med nudler"
+      "dish": "Boller i karry med ris"
     },
     {
-      "date": "10-12-2026",
+      "date": "17-12-2026",
       "weekday": "Torsdag",
-      "dish": "Græsk farsbrød med feta serveret med kartofler & sauce (svinekød)"
+      "dish": "Mexigryde med svinekød og bønner hertil kartofler"
+    },
+    {
+      "date": "18-12-2026",
+      "weekday": "Fredag",
+      "dish": "Stegte ris med æg, soja og kylling"
     }
   ],
   "Dalgas Have": [
     {
-      "date": "07-12-2026",
+      "date": "14-12-2026",
       "weekday": "Mandag",
-      "dish": "Butterchicken med urte yoghurt, fladbrød & jasmin ris"
+      "dish": "Spaghetti Bolognese"
     },
     {
-      "date": "08-12-2026",
+      "date": "15-12-2026",
       "weekday": "Tirsdag",
-      "dish": "Skinkeculotte med bagte rødløg, kartofler & estragon sauce"
+      "dish": "Marry me chicken med pasta"
     },
     {
-      "date": "09-12-2026",
+      "date": "16-12-2026",
       "weekday": "Onsdag",
-      "dish": "Chop suey med kylling og grøntsager serveret med nudler"
+      "dish": "Boller i karry med ris"
     },
     {
-      "date": "10-12-2026",
+      "date": "17-12-2026",
       "weekday": "Torsdag",
-      "dish": "Græsk farsbrød med feta serveret med kartofler & sauce (svinekød)"
+      "dish": "Mexigryde med svinekød og bønner hertil kartofler"
+    },
+    {
+      "date": "18-12-2026",
+      "weekday": "Fredag",
+      "dish": "Stegte ris med æg, soja og kylling"
     }
   ]
 }
